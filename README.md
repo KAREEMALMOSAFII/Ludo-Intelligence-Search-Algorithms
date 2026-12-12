@@ -1,5 +1,7 @@
 # Ludo (Java)
 
+[![CI](https://github.com/KAREEMALMOSAFII/ludo-intelligence-search-algorithms/actions/workflows/ci.yml/badge.svg)](https://github.com/KAREEMALMOSAFII/ludo-intelligence-search-algorithms/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A console Ludo game written in plain Java: board model, tokens, dice and a turn loop, with an `ExpectiMinMax` computer player sketched but **not finished yet**.
 
 It started as a university project on game-playing search algorithms. Ludo is a good fit for one of them: moves depend on a dice roll, so the right tool is an expectiminimax search with chance nodes, which is what the commented-out code in `Game.java` begins to build.
